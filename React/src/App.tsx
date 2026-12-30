@@ -1,6 +1,6 @@
 import { useCallback } from 'react';
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import TagBox from 'devextreme-react/tag-box';
 import type { ValueChangedEvent } from 'devextreme/ui/tag_box';
 import DataSource from 'devextreme/data/data_source';
