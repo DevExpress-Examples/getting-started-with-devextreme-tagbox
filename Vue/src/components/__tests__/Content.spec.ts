@@ -6,6 +6,6 @@ import Content from '../TagBoxContent.vue';
 describe('Content', () => {
   it('renders properly', () => {
     const wrapper = mount(Content);
-    expect(wrapper.find('#tag-box').exists()).toBe(true);
+    expect(wrapper.find('.dx-widget').exists()).toBe(true);
   });
 });
